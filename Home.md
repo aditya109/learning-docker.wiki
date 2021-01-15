@@ -1,5 +1,5 @@
 A Warm Welcome to the `learning-docker 🐳` wiki!
-Implementing NodeJS advanced concepts
+Implementing and learning Docker and related concepts
 
 ### Concepts Covered Here:
 
